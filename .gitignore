@@ -1,0 +1,14 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore model files
+*.keras
+*.h5
+
+# Ignore dataset
+dataset/
+
+# Ignore virtual environment
+venv/
+.env
